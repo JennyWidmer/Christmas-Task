@@ -14,15 +14,15 @@
 
   <div class="level-shell">
     <header class="level-header">
-      <a id="calendar-link" class="back-link" href="index.html">← Zurück zum Adventskalender</a>
+      <a id="calendar-link" class="back-link" href="index.html" data-i18n="backToCalendar">← Zurück zum Adventskalender</a>
     </header>
 
     <main>
       <section id="level-unavailable" class="unavailable-card" hidden>
-        <p class="eyebrow">🔒 Noch verschlossen</p>
-        <h1>Dieses Türchen ist noch nicht dran.</h1>
-        <p>Öffne es am passenden Dezembertag oder aktiviere den Testmodus im Kalender.</p>
-        <a class="action-button" href="index.html">Zum Kalender</a>
+        <p class="eyebrow" data-i18n="lockedEyebrow">🔒 Noch verschlossen</p>
+        <h1 data-i18n="lockedTitle">Dieses Türchen ist noch nicht dran.</h1>
+        <p data-i18n="lockedBody">Es wird am passenden Dezembertag freigeschaltet.</p>
+        <a class="action-button" href="index.html" data-i18n="calendarButton">Zum Kalender</a>
       </section>
 
       <div id="level-content" hidden>
@@ -40,13 +40,31 @@
 
         <section class="level-game escape-game" aria-labelledby="game-title">
           <div class="game-heading">
-            <p class="eyebrow">🗝️ Das Rätsel der Weihnachtswerkstatt</p>
-            <h2 id="game-title">Werkstatt-Akte <span id="puzzle-door-number"></span></h2>
-            <p>Geschichte lesen, Rätsel lösen und den Hinweis im Notizbuch sammeln.</p>
+            <p class="eyebrow" data-i18n="gameEyebrow">🗝️ Das Rätsel der Weihnachtswerkstatt</p>
+            <h2 id="game-title"><span id="game-title-label" data-i18n="caseFileTitle">Werkstatt-Akte</span> <span id="puzzle-door-number"></span></h2>
+            <p data-i18n="gameSubtitle">Lies die Akte, löse das Rätsel und sichere einen Hinweis.</p>
           </div>
 
+          <aside class="scoreboard" aria-label="Spielstand">
+            <div><span data-i18n="scoreLabel">Punkte</span><strong id="current-score">0</strong></div>
+            <div><span data-i18n="solvedLabel">Gelöst</span><strong id="solved-count">0/24</strong></div>
+            <div><span data-i18n="timeLabel">Zeit</span><strong id="active-time">00:00</strong></div>
+            <div><span data-i18n="bestLabel">Bestwert</span><strong id="best-score">0</strong></div>
+          </aside>
+          <p class="score-rules" data-i18n="scoreRules">100 Punkte pro Rätsel; Tipps und Fehlversuche kosten Punkte. Aufgedeckte Lösungen geben keine Punkte.</p>
+
+          <aside id="teacher-controls" class="teacher-controls" hidden>
+            <p id="teacher-mode-status" data-i18n="teacherModeActive">Lehrermodus aktiv – kein Spielfortschritt wird verändert.</p>
+            <div class="teacher-actions">
+              <button id="teacher-previous" class="secondary-button" type="button" data-i18n="previousDoor">← Vorheriges</button>
+              <button id="teacher-reveal" class="secondary-button" type="button" data-i18n="showSolution">Lösung anzeigen</button>
+              <button id="teacher-next" class="secondary-button" type="button" data-i18n="nextDoor">Nächstes →</button>
+            </div>
+            <p id="teacher-solution" class="teacher-solution" hidden></p>
+          </aside>
+
           <article class="puzzle-story-card">
-            <h3>Aus dem Werkstatt-Tagebuch</h3>
+            <h3 data-i18n="storyHeading">Aus dem Werkstatt-Tagebuch</h3>
             <p id="puzzle-story"></p>
           </article>
 
@@ -65,27 +83,27 @@
               <div class="answer-row">
                 <input id="puzzle-answer" name="answer" type="text" autocomplete="off"
                        autocapitalize="off" spellcheck="false" required>
-                <button id="check-answer" class="action-button" type="submit">Prüfen</button>
+                <button id="check-answer" class="action-button" type="submit" data-i18n="checkAnswer">Prüfen</button>
               </div>
             </form>
             <p id="puzzle-feedback" class="puzzle-feedback" role="status" aria-live="polite"></p>
 
             <div class="hint-area">
-              <button id="small-hint" class="secondary-button" type="button">Kleiner Tipp</button>
-              <button id="big-hint" class="secondary-button" type="button" disabled>Großer Tipp</button>
-              <button id="show-answer" class="reveal-button" type="button" hidden>Lösung zeigen</button>
+              <button id="small-hint" class="secondary-button" type="button" data-i18n="smallHint">Kleiner Tipp</button>
+              <button id="big-hint" class="secondary-button" type="button" disabled data-i18n="bigHint">Großer Tipp</button>
+              <button id="show-answer" class="reveal-button" type="button" hidden data-i18n="showAnswer">Lösung zeigen</button>
             </div>
             <div id="hint-output" class="hint-output" aria-live="polite"></div>
           </div>
 
           <details class="notebook-card" open>
-            <summary>📓 Notizbuch <span id="notebook-count"></span></summary>
-            <p class="notebook-intro">Hier bleiben deine gelösten Hinweise erhalten.</p>
+            <summary>📓 <span data-i18n="notebookTitle">Notizbuch</span> <span id="notebook-count"></span></summary>
+            <p class="notebook-intro" data-i18n="notebookIntro">Hier bleiben deine Hinweise erhalten.</p>
             <ol id="notebook-list" class="notebook-list"></ol>
           </details>
 
           <div class="game-reset-row">
-            <button id="reset-game" class="reset-button" type="button">Spiel zurücksetzen</button>
+            <button id="reset-game" class="reset-button" type="button" data-i18n="resetGame">Spiel zurücksetzen</button>
           </div>
         </section>
       </div>
@@ -93,7 +111,7 @@
 
     <footer>
       <span class="footer-star" aria-hidden="true">✦</span>
-      <p>Gemacht von Lucy Maeder und Jenny Widmer · KV Liestal BL</p>
+      <p data-i18n="footerCredit">Gemacht von Lucy Maeder und Jenny Widmer · KV Liestal BL</p>
       <span class="footer-star" aria-hidden="true">✦</span>
     </footer>
   </div>
@@ -102,10 +120,10 @@
            aria-labelledby="ending-title" hidden>
     <div class="ending-card">
       <div class="ending-door" aria-hidden="true">🚪</div>
-      <p class="eyebrow">✨ Die Werkstatt ist gerettet ✨</p>
-      <h2 id="ending-title">Frohe Weihnachten!</h2>
-      <p>Das Schloss klickt auf. Der Weihnachtsmann tritt aus der Werkstatt, und die Glocken klingen über dem verschneiten Dorf. Dank deiner Hinweise können die Geschenke rechtzeitig auf die Reise gehen.</p>
-      <a class="action-button" href="index.html">Zurück zum Kalender</a>
+      <p class="eyebrow" data-i18n="endingEyebrow">✨ Die Werkstatt ist gerettet ✨</p>
+      <h2 id="ending-title" data-i18n="endingTitle">Frohe Weihnachten!</h2>
+      <p id="ending-copy" data-i18n="endingCopy">Milo gesteht, dass er die Vorbereitungen verzögert hat, weil er nicht allein zurückbleiben wollte. Alle helfen ihm, sich als Teil des Teams zu fühlen.</p>
+      <a class="action-button" href="index.html" data-i18n="calendarButton">Zurück zum Kalender</a>
     </div>
   </section>
 </body>

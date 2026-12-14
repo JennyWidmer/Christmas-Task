@@ -14,36 +14,41 @@
 
   <div class="page-shell">
     <header class="site-header">
-      <p class="eyebrow">✨ Eine kleine tägliche Überraschung ✨</p>
-      <h1>Adventskalender <span>2026</span></h1>
-      <p class="intro">Öffne jeden Tag ein Türchen und lass dich überraschen.</p>
+      <div class="page-tools">
+        <label class="language-picker" for="language-select">
+          <span data-i18n="languageLabel">Sprache</span>
+          <select id="language-select" aria-label="Sprache">
+            <option value="de">Deutsch</option>
+            <option value="fr">Français</option>
+            <option value="en">English</option>
+          </select>
+        </label>
+        <button id="teacher-mode-toggle" class="teacher-mode-toggle" type="button" data-i18n="teacherModeButton">Lehrermodus</button>
+      </div>
+      <p class="eyebrow" data-i18n="banner">✨ Eine kleine tägliche Überraschung ✨</p>
+      <h1><span data-i18n="calendarTitle">Adventskalender</span> <span>2026</span></h1>
+      <p class="intro" data-i18n="calendarIntro">Öffne jeden Tag ein Türchen und lass dich überraschen.</p>
     </header>
 
     <main>
       <section class="calendar-section" aria-labelledby="calendar-title">
         <div class="calendar-heading">
           <div>
-            <h2 id="calendar-title">Dein Weihnachtscountdown</h2>
-            <p id="calendar-hint">Wähle ein Türchen für seine Überraschung, sein Zitat und Level.</p>
+            <h2 id="calendar-title" data-i18n="countdownTitle">Dein Weihnachtscountdown</h2>
+            <p id="calendar-hint" data-i18n="calendarHint">Wähle ein Türchen für seine Überraschung, sein Zitat und Level.</p>
           </div>
-          <label class="test-mode">
-            <input id="test-mode" type="checkbox">
-            <span class="switch" aria-hidden="true"></span>
-            <span>Testmodus</span>
-          </label>
         </div>
-        <p id="calendar-status" class="calendar-status" role="status" aria-live="polite"></p>
         <div id="calendar-grid" class="calendar-grid" aria-describedby="calendar-hint"></div>
         <aside class="puzzle-intro" aria-labelledby="puzzle-intro-title">
-          <h3 id="puzzle-intro-title">🗝️ Das Rätsel der Weihnachtswerkstatt</h3>
-          <p>Hinter jedem Türchen wartet ein neues Rätsel. Löse es, sammle Hinweise im Notizbuch und setze am 24. Dezember den Schlusscode zusammen.</p>
+          <h3 id="puzzle-intro-title" data-i18n="puzzleIntroTitle">🗝️ Das Rätsel der Weihnachtswerkstatt</h3>
+          <p data-i18n="puzzleIntroBody">Hinter jedem Türchen wartet ein neues Rätsel. Löse es, sammle Hinweise im Notizbuch und setze am 24. Dezember den Schlusscode zusammen.</p>
         </aside>
         <aside class="quote-card mindset-card" aria-labelledby="quote-title">
           <span class="quote-sparkle" aria-hidden="true">✦</span>
           <div>
-            <h3 id="quote-title">Dein Mindset-Gedanke</h3>
+            <h3 id="quote-title" data-i18n="mindsetTitle">Dein Mindset-Gedanke</h3>
             <p id="mindset-quote">Du musst nicht alles heute schaffen. Schritt für Schritt ist auch ein Weg.</p>
-            <p class="quote-attribution">Ein kleiner Weihnachtsgedanke für dich</p>
+            <p class="quote-attribution" data-i18n="mindsetAttribution">Ein kleiner Weihnachtsgedanke für dich</p>
           </div>
           <span class="quote-sparkle" aria-hidden="true">✦</span>
         </aside>
@@ -52,7 +57,7 @@
 
     <footer>
       <span class="footer-star" aria-hidden="true">✦</span>
-      <p>Gemacht von Lucy Maeder und Jenny Widmer · KV Liestal BL</p>
+      <p data-i18n="footerCredit">Gemacht von Lucy Maeder und Jenny Widmer · KV Liestal BL</p>
       <span class="footer-star" aria-hidden="true">✦</span>
     </footer>
   </div>

@@ -94,8 +94,49 @@ button {
 }
 
 .site-header {
+  position: relative;
   margin: 0 0 34px;
+  padding-top: 42px;
   text-align: center;
+}
+
+.page-tools {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.language-picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+.language-picker select {
+  padding: 7px 10px;
+  border: 1px solid rgba(232, 180, 76, .45);
+  border-radius: 9px;
+  background: var(--night-light);
+  color: var(--cream);
+}
+
+.teacher-mode-toggle {
+  padding: 7px 11px;
+  border: 1px solid rgba(232, 180, 76, .45);
+  border-radius: 9px;
+  background: var(--wine);
+  color: var(--cream);
+  cursor: pointer;
+  font-size: .85rem;
+}
+
+.teacher-mode-toggle:hover {
+  filter: brightness(1.12);
 }
 
 .eyebrow {
@@ -160,66 +201,6 @@ h1 span {
   margin-bottom: 0;
   color: var(--muted);
   font-size: .95rem;
-}
-
-.test-mode {
-  display: inline-flex;
-  flex: 0 0 auto;
-  align-items: center;
-  gap: 9px;
-  color: var(--cream);
-  cursor: pointer;
-  font-size: .9rem;
-  user-select: none;
-}
-
-.test-mode input {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  opacity: 0;
-}
-
-.switch {
-  position: relative;
-  width: 42px;
-  height: 24px;
-  border: 1px solid rgba(255, 255, 255, .35);
-  border-radius: 99px;
-  background: var(--night-light);
-  transition: background .2s ease;
-}
-
-.switch::after {
-  position: absolute;
-  top: 3px;
-  left: 3px;
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  background: white;
-  content: "";
-  transition: transform .2s ease;
-}
-
-.test-mode input:checked + .switch {
-  background: var(--pine);
-}
-
-.test-mode input:checked + .switch::after {
-  transform: translateX(18px);
-}
-
-.test-mode input:focus-visible + .switch {
-  outline: 3px solid var(--gold);
-  outline-offset: 3px;
-}
-
-.calendar-status {
-  min-height: 1.25em;
-  margin: 0 0 10px;
-  color: var(--gold);
-  font-size: .92rem;
 }
 
 .calendar-grid {
@@ -528,6 +509,75 @@ footer p {
 .game-heading > p:last-child {
   margin-bottom: 0;
   color: var(--muted);
+}
+
+.scoreboard {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 18px;
+}
+
+.scoreboard > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid rgba(232, 180, 76, .25);
+  border-radius: 10px;
+  background: rgba(15, 27, 45, .55);
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+.scoreboard strong {
+  color: var(--gold);
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+.score-rules {
+  margin: -8px 0 18px;
+  color: var(--muted);
+  font-size: .82rem;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.teacher-controls {
+  margin: 0 0 18px;
+  padding: 15px;
+  border: 1px solid rgba(232, 180, 76, .35);
+  border-radius: 12px;
+  background: rgba(47, 107, 79, .22);
+}
+
+.teacher-controls[hidden],
+.teacher-solution[hidden],
+.answer-form[hidden],
+.hint-area[hidden],
+#puzzle-feedback[hidden],
+#reset-game[hidden] {
+  display: none;
+}
+
+.teacher-controls > p:first-child {
+  margin-bottom: 10px;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.teacher-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.teacher-solution {
+  margin: 12px 0 0;
+  color: var(--cream);
+  font-weight: 700;
 }
 
 .puzzle-story-card,
@@ -900,6 +950,20 @@ footer p {
 }
 
 @media (max-width: 700px) {
+  .site-header {
+    padding-top: 0;
+  }
+
+  .page-tools {
+    position: static;
+    justify-content: flex-end;
+    margin-bottom: 18px;
+  }
+
+  .scoreboard {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .quote-card {
     gap: 10px;
     padding: 15px 11px;
