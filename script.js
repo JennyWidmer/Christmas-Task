@@ -2,30 +2,30 @@
 
 // Kalendertexte und Zitate bleiben wie bisher den Türchennummern zugeordnet.
 const surprises = [
-  { emoji: "🕯️", text: "Die erste Adventskerze leuchtet für Hoffnung.", quote: "Du darfst langsam gehen. Auch kleine Schritte bringen dich weiter." },
-  { emoji: "🦌", text: "Rentiere können ihre Augenfarbe im Winter ändern.", quote: "Du musst nicht alles allein schaffen. Hilfe anzunehmen ist mutig." },
-  { emoji: "🍪", text: "Warum versteckt sich der Keks? Er fühlt sich krümelig.", quote: "Pausen sind kein Umweg, sondern Teil des Weges." },
-  { emoji: "🎄", text: "Der Weihnachtsbaum darf heute besonders funkeln.", quote: "Du bist wertvoll, auch an Tagen, an denen du dich nicht so fühlst." },
+  { emoji: "🕯️", text: "Die erste Adventskerze leuchtet für Hoffnung.", quote: "Auch ein kleines Licht kann dir helfen, den nächsten Schritt zu sehen." },
+  { emoji: "🦌", text: "Rentiere können ihre Augenfarbe im Winter ändern.", quote: "Du darfst dich verändern und trotzdem ganz du selbst bleiben." },
+  { emoji: "🍪", text: "Warum versteckt sich der Keks? Er fühlt sich krümelig.", quote: "Wenn du dich heute etwas zerkrümelt fühlst, geh freundlich mit dir um." },
+  { emoji: "🎄", text: "Der Weihnachtsbaum darf heute besonders funkeln.", quote: "Du musst nicht heller strahlen als andere, um wertvoll zu sein." },
   { emoji: "☕", text: "Mach es dir gemütlich: Eine Pause ist auch ein Geschenk.", quote: "Atme einmal tief durch. Für diesen Moment reicht das." },
-  { emoji: "🎮", text: "Schnapp dir das nächste Level im Weihnachts-Runner!", quote: "Du darfst stolz auf dich sein – auch für das, was niemand sieht." },
-  { emoji: "⭐", text: "Du bist heller als der schönste Weihnachtsstern.", quote: "Deine Gefühle dürfen da sein. Sie machen dich nicht falsch." },
-  { emoji: "🧦", text: "Weihnachtssocken: die gemütlichste Deko überhaupt.", quote: "Es ist okay, nicht immer für alle stark zu sein." },
-  { emoji: "🍊", text: "Orangen waren früher ein kostbares Weihnachtsgeschenk.", quote: "Vergleiche deinen Weg nicht mit dem von anderen." },
-  { emoji: "🔔", text: "Klingeling! Heute ist ein guter Tag für gute Nachrichten.", quote: "Du verdienst Freundlichkeit – auch von dir selbst." },
-  { emoji: "🧣", text: "Wärme teilen macht den Winter gleich viel schöner.", quote: "Ein schwieriger Tag ist nicht automatisch ein schwieriges Leben." },
-  { emoji: "🎮", text: "Ein neues Level wartet im Weihnachts-Runner auf dich.", quote: "Du musst nicht perfekt sein, um genug zu sein." },
+  { emoji: "🎮", text: "Schnapp dir das nächste Level im Weihnachts-Runner!", quote: "Jeder geschaffte Level ist ein Grund, stolz auf dich zu sein – nicht nur der Highscore." },
+  { emoji: "⭐", text: "Du bist heller als der schönste Weihnachtsstern.", quote: "Auch an dunklen Tagen darf dein eigenes Licht leuchten." },
+  { emoji: "🧦", text: "Weihnachtssocken: die gemütlichste Deko überhaupt.", quote: "Kleine gemütliche Momente dürfen dir Wärme und Geborgenheit schenken." },
+  { emoji: "🍊", text: "Orangen waren früher ein kostbares Weihnachtsgeschenk.", quote: "Eine kleine Aufmerksamkeit kann Freude machen – beim Schenken und beim Annehmen." },
+  { emoji: "🔔", text: "Klingeling! Heute ist ein guter Tag für gute Nachrichten.", quote: "Lass gute Worte nachklingen – auch die, die du dir selbst sagst." },
+  { emoji: "🧣", text: "Wärme teilen macht den Winter gleich viel schöner.", quote: "Wärme, die du teilst, darfst du auch selbst annehmen." },
+  { emoji: "🎮", text: "Ein neues Level wartet im Weihnachts-Runner auf dich.", quote: "Du darfst einen Level neu starten und in deinem Tempo weiterspielen." },
   { emoji: "🧤", text: "Ein Handschuh sagt zum anderen: Wir passen zusammen!", quote: "Menschen, die dir guttun, dürfen Teil deines Weges sein." },
   { emoji: "🍫", text: "Kakao schmeckt am besten mit einer Prise Weihnachtszauber.", quote: "Gönn dir einen Moment, in dem du nichts leisten musst." },
-  { emoji: "🕊️", text: "Frieden beginnt oft mit einem freundlichen Wort.", quote: "Es ist in Ordnung, Grenzen zu setzen und Nein zu sagen." },
-  { emoji: "🎁", text: "Das schönste Geschenk ist gemeinsame Zeit.", quote: "Du bist mehr als deine To-do-Liste." },
+  { emoji: "🕊️", text: "Frieden beginnt oft mit einem freundlichen Wort.", quote: "Ein friedliches Miteinander schliesst ein klares, freundliches Nein nicht aus." },
+  { emoji: "🎁", text: "Das schönste Geschenk ist gemeinsame Zeit.", quote: "Gemeinsame Zeit ist ein Geschenk, das nicht perfekt geplant sein muss." },
   { emoji: "❄️", text: "Jede Schneeflocke ist ein kleines Winterkunstwerk.", quote: "So wie Schneeflocken bist auch du einzigartig." },
   { emoji: "🎮", text: "Der Schlitten bringt dich ins nächste Runner-Level!", quote: "Du darfst neu anfangen – so oft, wie du es brauchst." },
-  { emoji: "🦉", text: "Was liest der Elf am liebsten? Eine Wichtel-Bibliothek!", quote: "Auch wenn du es gerade nicht spürst: Du bist nicht allein." },
+  { emoji: "🦉", text: "Was liest der Elf am liebsten? Eine Wichtel-Bibliothek!", quote: "Du musst dein Kapitel nicht allein lesen – Hilfe anzunehmen ist mutig." },
   { emoji: "🌟", text: "Ein kleines Lächeln kann einen ganzen Tag erhellen.", quote: "Feiere die kleinen Dinge. Sie zählen genauso." },
-  { emoji: "🧁", text: "Backtipp: Eine Prise Liebe kommt in jedes Rezept.", quote: "Du musst deinen Wert nicht erst beweisen." },
+  { emoji: "🧁", text: "Backtipp: Eine Prise Liebe kommt in jedes Rezept.", quote: "Du musst nicht alles richtig machen, um liebenswert zu sein." },
   { emoji: "🛷", text: "Der schnellste Weg durch den Schnee? Mit viel Schwung!", quote: "Wenn der Weg zu gross wirkt, schau nur auf den nächsten Schritt." },
   { emoji: "🎶", text: "Summ heute dein Lieblings-Weihnachtslied.", quote: "Mach Platz für das, was dir Freude und Ruhe schenkt." },
-  { emoji: "🎮", text: "Das letzte Spezial-Türchen: Zeig deinen Highscore!", quote: "Du hast schon vieles geschafft. Gib dir selbst Anerkennung dafür." }
+  { emoji: "🎮", text: "Das letzte Spezial-Türchen: Zeig deinen Highscore!", quote: "Dein Wert hängt nicht vom Highscore ab – du darfst trotzdem stolz auf deinen Fortschritt sein." }
 ];
 
 // Lösungen liegen nur als Base64 und Prüfsumme vor, nicht als Klartext.
@@ -302,12 +302,12 @@ const mindsetThoughts = [
 ];
 
 const scenePalettes = [
-  ["#49345f", "#172b4d", "rgba(255, 202, 105, .52)"],
-  ["#24604e", "#102c36", "rgba(170, 226, 190, .4)"],
-  ["#884331", "#3b243c", "rgba(255, 195, 117, .45)"],
-  ["#235170", "#131d42", "rgba(128, 206, 237, .42)"],
-  ["#8b3150", "#3a1c42", "rgba(255, 164, 174, .38)"],
-  ["#98632e", "#3d2c37", "rgba(255, 212, 125, .48)"]
+  ["#1A2A44", "#0F1B2D", "rgba(232, 180, 76, .3)"],
+  ["#2F6B4F", "#0F1B2D", "rgba(232, 180, 76, .25)"],
+  ["#A3283A", "#0F1B2D", "rgba(232, 180, 76, .25)"],
+  ["#1A2A44", "#0F1B2D", "rgba(47, 107, 79, .28)"],
+  ["#2F6B4F", "#1A2A44", "rgba(232, 180, 76, .25)"],
+  ["#A3283A", "#1A2A44", "rgba(232, 180, 76, .25)"]
 ];
 
 const storageKeys = {
@@ -379,6 +379,21 @@ function isDoorAvailable(number, testMode) {
   const today = new Date();
   return today.getFullYear() > 2026 ||
     (today.getFullYear() === 2026 && today.getMonth() === 11 && today.getDate() >= number);
+}
+
+function continueAfterPuzzle(number) {
+  const nextDoor = number + 1;
+  const testMode = new URLSearchParams(window.location.search).get("test") === "1";
+
+  if (nextDoor > 24) return;
+  if (!isDoorAvailable(nextDoor, testMode)) {
+    window.location.href = testMode ? "index.html?test=1" : "index.html";
+    return;
+  }
+
+  const parameters = new URLSearchParams({ door: String(nextDoor) });
+  if (testMode) parameters.set("test", "1");
+  window.location.href = `level.html?${parameters.toString()}`;
 }
 
 function shuffledDoorNumbers() {
@@ -483,11 +498,12 @@ function initLevelPage() {
   document.body.style.setProperty("--scene-end", palette[1]);
   document.body.style.setProperty("--scene-glow", palette[2]);
   document.body.style.setProperty("--scene-motif", `"${surprise.emoji}"`);
-  document.querySelector("#level-number").textContent = `TÜRCHEN ${String(number).padStart(2, "0")} · LEVEL ${String(number).padStart(2, "0")}`;
+  document.querySelector("#level-number").textContent = `Türchen ${String(number).padStart(2, "0")} · Level ${String(number).padStart(2, "0")}`;
   document.querySelector("#level-title").textContent = `Türchen ${number}`;
   document.querySelector("#level-motif").textContent = surprise.emoji;
   document.querySelector("#level-surprise").textContent = surprise.text;
   document.querySelector("#level-quote").textContent = `„${surprise.quote}“`;
+  document.querySelector("#level-quote-attribution").textContent = "Ein kleiner Weihnachtsgedanke";
 
   content.hidden = false;
   document.querySelector("#puzzle-door-number").textContent = `${String(number).padStart(2, "0")} / 24`;
@@ -710,8 +726,11 @@ function completePuzzle(number, revealed) {
   savePuzzleProgress();
   renderPuzzle(number);
   renderNotebook();
-
-  if (puzzle.final) showEnding();
+  if (puzzle.final) {
+    showEnding();
+  } else {
+    continueAfterPuzzle(number);
+  }
 }
 
 function showPuzzleAnswer() {
