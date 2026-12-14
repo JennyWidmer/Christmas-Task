@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102744">
+  <meta name="description" content="Dein Adventskalender-Türchen mit Escape-Rätsel, Hinweis im Notizbuch und Mindset-Zitat.">
+  <title>Dein Adventskalender-Level</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="level-page" data-page="level">
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <div class="level-shell">
+    <header class="level-header">
+      <a id="calendar-link" class="back-link" href="index.html">← Zurück zum Adventskalender</a>
+    </header>
+
+    <main>
+      <section id="level-unavailable" class="unavailable-card" hidden>
+        <p class="eyebrow">🔒 Noch verschlossen</p>
+        <h1>Dieses Türchen ist noch nicht dran.</h1>
+        <p>Öffne es am passenden Dezembertag oder aktiviere den Testmodus im Kalender.</p>
+        <a class="action-button" href="index.html">Zum Kalender</a>
+      </section>
+
+      <div id="level-content" hidden>
+        <section id="level-hero" class="level-hero" aria-labelledby="level-title">
+          <div class="hero-copy">
+            <p id="level-kicker" class="eyebrow">🎄 Dein Adventsmoment</p>
+            <p id="level-number" class="level-number"></p>
+            <h1 id="level-title"></h1>
+            <p id="level-surprise" class="level-surprise"></p>
+          </div>
+          <div id="level-motif" class="hero-motif" aria-hidden="true"></div>
+        </section>
+
+        <section class="level-quote-card" aria-labelledby="level-quote-heading">
+          <p id="level-quote-heading" class="eyebrow">✦ Ein Gedanke für dich ✦</p>
+          <blockquote id="level-quote"></blockquote>
+          <p class="quote-attribution">Ein kleiner Weihnachtsgedanke</p>
+        </section>
+
+        <section class="level-game escape-game" aria-labelledby="game-title">
+          <div class="game-heading">
+            <p class="eyebrow">🗝️ Das Rätsel der Weihnachtswerkstatt</p>
+            <h2 id="game-title">Werkstatt-Akte <span id="puzzle-door-number"></span></h2>
+            <p>Geschichte lesen, Rätsel lösen und den Hinweis im Notizbuch sammeln.</p>
+          </div>
+
+          <article class="puzzle-story-card">
+            <h3>Aus dem Werkstatt-Tagebuch</h3>
+            <p id="puzzle-story"></p>
+          </article>
+
+          <div class="puzzle-card">
+            <div class="puzzle-meta">
+              <span id="puzzle-type" class="puzzle-type"></span>
+              <span id="puzzle-prerequisites" class="puzzle-prerequisites"></span>
+            </div>
+            <h3 id="puzzle-title"></h3>
+            <p id="puzzle-question" class="puzzle-question"></p>
+            <div id="puzzle-visual" class="puzzle-visual" aria-live="polite"></div>
+            <p id="puzzle-lock-notice" class="puzzle-lock-notice" hidden></p>
+
+            <form id="answer-form" class="answer-form">
+              <label id="answer-label" for="puzzle-answer">Deine Antwort</label>
+              <div class="answer-row">
+                <input id="puzzle-answer" name="answer" type="text" autocomplete="off"
+                       autocapitalize="off" spellcheck="false" required>
+                <button id="check-answer" class="action-button" type="submit">Prüfen</button>
+              </div>
+            </form>
+            <p id="puzzle-feedback" class="puzzle-feedback" role="status" aria-live="polite"></p>
+
+            <div class="hint-area">
+              <button id="small-hint" class="secondary-button" type="button">Kleiner Tipp</button>
+              <button id="big-hint" class="secondary-button" type="button" disabled>Großer Tipp</button>
+              <button id="show-answer" class="reveal-button" type="button" hidden>Lösung zeigen</button>
+            </div>
+            <div id="hint-output" class="hint-output" aria-live="polite"></div>
+          </div>
+
+          <details class="notebook-card" open>
+            <summary>📓 Notizbuch <span id="notebook-count"></span></summary>
+            <p class="notebook-intro">Hier bleiben deine gelösten Hinweise erhalten.</p>
+            <ol id="notebook-list" class="notebook-list"></ol>
+          </details>
+
+          <div class="game-reset-row">
+            <button id="reset-game" class="reset-button" type="button">Spiel zurücksetzen</button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <span class="footer-star" aria-hidden="true">✦</span>
+      <p>Gemacht von Lucy Maeder und Jenny Widmer · KV Liestal BL</p>
+      <span class="footer-star" aria-hidden="true">✦</span>
+    </footer>
+  </div>
+
+  <section id="ending-scene" class="ending-scene" role="dialog" aria-modal="true"
+           aria-labelledby="ending-title" hidden>
+    <div class="ending-card">
+      <div class="ending-door" aria-hidden="true">🚪</div>
+      <p class="eyebrow">✨ Die Werkstatt ist gerettet ✨</p>
+      <h2 id="ending-title">Frohe Weihnachten!</h2>
+      <p>Das Schloss klickt auf. Der Weihnachtsmann tritt aus der Werkstatt, und die Glocken klingen über dem verschneiten Dorf. Dank deiner Hinweise können die Geschenke rechtzeitig auf die Reise gehen.</p>
+      <a class="action-button" href="index.html">Zurück zum Kalender</a>
+    </div>
+  </section>
+</body>
+</html>

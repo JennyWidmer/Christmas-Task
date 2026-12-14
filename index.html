@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07152f">
+  <meta name="description" content="Ein interaktiver Adventskalender mit täglichen Überraschungen und stärkenden Mindset-Gedanken.">
+  <title>Adventskalender 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="calendar">
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <div class="page-shell">
+    <header class="site-header">
+      <p class="eyebrow">✨ Eine kleine tägliche Überraschung ✨</p>
+      <h1>Adventskalender <span>2026</span></h1>
+      <p class="intro">Öffne jeden Tag ein Türchen und lass dich überraschen.</p>
+    </header>
+
+    <main>
+      <section class="calendar-section" aria-labelledby="calendar-title">
+        <div class="calendar-heading">
+          <div>
+            <h2 id="calendar-title">Dein Weihnachtscountdown</h2>
+            <p id="calendar-hint">Wähle ein Türchen für seine Überraschung, sein Zitat und Level.</p>
+          </div>
+          <label class="test-mode">
+            <input id="test-mode" type="checkbox">
+            <span class="switch" aria-hidden="true"></span>
+            <span>Testmodus</span>
+          </label>
+        </div>
+        <p id="calendar-status" class="calendar-status" role="status" aria-live="polite"></p>
+        <div id="calendar-grid" class="calendar-grid" aria-describedby="calendar-hint"></div>
+        <aside class="quote-card mindset-card" aria-labelledby="quote-title">
+          <span class="quote-sparkle" aria-hidden="true">✦</span>
+          <div>
+            <h3 id="quote-title">Dein Mindset-Gedanke</h3>
+            <p id="mindset-quote">Du musst nicht alles heute schaffen. Schritt für Schritt ist auch ein Weg.</p>
+            <p class="quote-attribution">Ein kleiner Weihnachtsgedanke für dich</p>
+          </div>
+          <span class="quote-sparkle" aria-hidden="true">✦</span>
+        </aside>
+      </section>
+    </main>
+
+    <footer>
+      <span class="footer-star" aria-hidden="true">✦</span>
+      <p>Gemacht von Lucy Maeder und Jenny Widmer · KV Liestal BL</p>
+      <span class="footer-star" aria-hidden="true">✦</span>
+    </footer>
+  </div>
+
+</body>
+</html>
