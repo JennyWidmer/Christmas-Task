@@ -831,6 +831,18 @@ function shuffledDoorNumbers() {
   return numbers;
 }
 
+function revealTeacherButton(event) {
+  const isShortcut = (event.ctrlKey || event.metaKey) &&
+    event.shiftKey && !event.altKey && event.code === "KeyL";
+  if (!isShortcut) return;
+
+  const button = document.querySelector("#teacher-mode-toggle");
+  if (!button || !button.hidden) return;
+  event.preventDefault();
+  button.hidden = false;
+  button.focus();
+}
+
 function initCalendar() {
   const grid = document.querySelector("#calendar-grid");
   applyTranslations();
@@ -1366,6 +1378,9 @@ window.addEventListener("resize", resizeSnowCanvas);
 
 if (document.body.dataset.page === "calendar") initCalendar();
 if (document.body.dataset.page === "level") initLevelPage();
+if (document.body.dataset.page === "calendar") {
+  document.addEventListener("keydown", revealTeacherButton);
+}
 
 document.querySelector("#answer-form")?.addEventListener("submit", submitAnswer);
 document.querySelector("#small-hint")?.addEventListener("click", () => useHint(1));

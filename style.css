@@ -135,6 +135,10 @@ button {
   font-size: .85rem;
 }
 
+.teacher-mode-toggle[hidden] {
+  display: none;
+}
+
 .teacher-mode-toggle:hover {
   filter: brightness(1.12);
 }
